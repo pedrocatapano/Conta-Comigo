@@ -1,10 +1,10 @@
 # Conta Comigo
 
-Jogo educativo de matemática para alunos do ensino fundamental. Neste projeto universitário, o jogador pratica as quatro operações em rodadas de dez perguntas. A cada resposta, o jogo mostra se houve acerto ou erro.
+Jogo de matemática em Python e Pygame para alunos do ensino fundamental. Cada rodada traz dez perguntas de uma das quatro operações, com correção imediata e desbloqueio de níveis por desempenho.
 
-**[Experimentar no navegador](https://pedrocatapano.vercel.app/#projetos/conta-comigo)** · [Ver o código em Python](PCA_VFinal.py)
+**[Jogar no navegador](https://pedrocatapano.vercel.app/#projetos/conta-comigo)** · [Código em Python](PCA_VFinal.py) · [Executar localmente](#executar-localmente)
 
-A demonstração do portfólio é uma recriação para a web. Este repositório contém a versão original para Windows, feita com Python e Pygame.
+A versão jogável no portfólio é uma recriação para a web. Este repositório contém o projeto universitário original para Windows.
 
 ## Como jogar
 
@@ -21,15 +21,15 @@ A demonstração do portfólio é uma recriação para a web. Este repositório 
 
 Na divisão, digite o inteiro mais próximo. Em empates, a função `round()` do Python escolhe o inteiro par mais próximo. Assim, 5 ÷ 2 resulta em 2 e 7 ÷ 2 resulta em 4.
 
-## Executar no Windows
+## Executar localmente
 
-O jogo usa Pygame para a interface gráfica e `ctypes.windll` para uma chamada específica do Windows. Use um computador com ambiente gráfico, Git e Python 3 instalado. O exemplo abaixo usa o inicializador `py` com Python 3.12.
+O jogo usa Pygame para a interface gráfica e `ctypes.windll` para uma chamada específica do Windows. Para executar os comandos abaixo, instale o Git e o Python 3.12 com o inicializador `py` no Windows.
 
 No PowerShell, execute os comandos em uma pasta onde queira salvar o projeto.
 
 ```powershell
-git clone https://github.com/pedrocatapano/Project-Conta-Comigo.git
-Set-Location -LiteralPath .\Project-Conta-Comigo
+git clone https://github.com/pedrocatapano/Conta-Comigo.git
+Set-Location -LiteralPath .\Conta-Comigo
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install pygame
 .\.venv\Scripts\python.exe .\PCA_VFinal.py

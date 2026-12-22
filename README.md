@@ -2,7 +2,7 @@
 
 Jogo de matemática em Python e Pygame para alunos do ensino fundamental. Cada rodada traz dez perguntas de uma das quatro operações, com correção imediata e desbloqueio de níveis por desempenho.
 
-**[Jogar no navegador](https://pedrocatapano.vercel.app/#projetos/conta-comigo)** · [Código em Python](PCA_VFinal.py) · [Executar localmente](#executar-localmente)
+ [Código em Python](PCA_VFinal.py) · [Executar localmente](#executar-localmente)
 
 A versão jogável no portfólio é uma recriação para a web. Este repositório contém o projeto universitário original para Windows.
 
